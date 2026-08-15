@@ -2,12 +2,17 @@
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXiPeGwPbXiVmqNcuvDRL-UEIEcDn7qTEb3g&s" group-title="El Salvador", EL SALVADOR | CANAL 23
 https://tvo.flynetwifi.com/5crjmr1645tqt71ovagufgc1x3d/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Canal4" tvg-name="CANAL 4 OP1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/Canal_4_TCS.png" group-title="EL SALVADOR",CANAL 4 OP1
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/17580.ts
 
-
-
+#EXTINF:-1 tvg-id="Canal6.sv" tvg-name="CANAL 6" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2016/06/Canal-6-El-Salvador-en-vivo-Online.png" group-title="EL SALVADOR",CANAL 6
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/17581.ts
 
 #EXTINF:-1 tvg-logo="https://www.tvenvivo.com.ar/wp-content/uploads/2023/10/canal-10-el-salvador.png" group-title="El Salvador", EL SALVADOR | Canal 10
 https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="CANAL 12" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3f/Canal12SV2025.svg/revision/latest/scale-to-width-down/1000?cb=20250811170623&path-prefix=es" group-title="EL SALVADOR",CANAL 12
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/17583.ts
 
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b7/Canal_19_El_Salvador.png/revision/latest?cb=20210621012348&path-prefix=es" group-title="El Salvador", EL SALVADOR | Canal 19 Megavisión
@@ -35,8 +40,6 @@ https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_o
 
 
 
-
-
 #EXTINF:0 tvg-country="CA" tvg-logo="https://i.imgur.com/mhhVQE6.png" group-title="Canada",CA | Global News,Global News
 https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8?checkedby:iptvcat.com
 
@@ -51,9 +54,119 @@ https://live.corusdigitaldev.com/groupa/live/48a5882b-a1ec-42d7-bfd7-6c2739e737d
 https://live.corusdigitaldev.com/groupd/live/8970c668-40cd-4ca9-8c4d-25fd04f619b5/live.isml/.m3u8?checkedby:iptvcat.com
 
 
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV TORONTO" tvg-logo="https://static.epg.best/ca/CFQC.ca.png" group-title="Canada", CTV TORONTO
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/218222.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV OTTAWA" tvg-logo="https://www.pngall.com/wp-content/uploads/16/CTV-Channel-Logo-PNG-Photo-300x225.png" group-title="Canada",CA: CTV OTTAWA
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/218225.ts
 
 
 
+
+
+##################################################  CANADA SPORTS ########################################################
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: HPITV" tvg-logo="https://logo.iptveditor.com/hpitv.png" group-title="CANADA - SPORTS",CA: HPITV
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213976.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: GOLF CHANNEL" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8sHtPdhQAPanbfxENElfaJmQ1PRHWOn-ORCRfNbRQ62Fg.png" group-title="CANADA - SPORTS",CA: GOLF CHANNEL
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213977.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: NBA TV CANADA" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8sQvaddk0ZIyFr8ct9q4yvTKLIFmR_dGjOmS8hfOhEM7A.png" group-title="CANADA - SPORTS",CA: NBA TV CANADA
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213978.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TVA SPORTS 2" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8vCs9NNOhRyPyerUbR0DUITOkEdKx1mfTfKRms67YxCNw.png" group-title="CANADA - SPORTS",CA: TVA SPORTS 2
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213979.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: NBA TV" tvg-logo="http://www.tmsimg.com/assets/s32281_ll_h3_ad.png" group-title="CANADA - SPORTS",CA: NBA TV
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213980.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: GOLF" tvg-logo="http://icon.guard447.cyou/logos/ENG_Canada/golf_channel.png" group-title="CANADA - SPORTS",CA: GOLF
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213981.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SPORTSNET ONE | SN1" tvg-logo="http://www.tmsimg.com/assets/s100558_ll_h3_aa.png" group-title="CANADA - SPORTS",CA: SPORTSNET ONE | SN1
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213982.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SPORTSNET 360 | SN360" tvg-logo="http://www.tmsimg.com/assets/s49952_ll_h3_aa.png" group-title="CANADA - SPORTS",CA: SPORTSNET 360 | SN360
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213983.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SPORTSNET PACIFIC | SNP" tvg-logo="http://www.tmsimg.com/assets/s18801_ll_h3_aa.png" group-title="CANADA - SPORTS",CA: SPORTSNET PACIFIC | SNP
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213984.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SPORTSNET WEST | SNW" tvg-logo="http://www.tmsimg.com/assets/s61742_ll_h3_aa.png" group-title="CANADA - SPORTS",CA: SPORTSNET WEST | SNW
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213985.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SPORTSNET EAST | SNE" tvg-logo="http://www.tmsimg.com/assets/s18798_ll_h3_aa.png" group-title="CANADA - SPORTS",CA: SPORTSNET EAST | SNE
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213986.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SPORTSNET ONTARIO | SNO" tvg-logo="http://www.tmsimg.com/assets/s18799_ll_h3_aa.png" group-title="CANADA - SPORTS",CA: SPORTSNET ONTARIO | SNO
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213987.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN" tvg-logo="http://icon.guard447.cyou/logos/ENG_Canada/tsn.jpg" group-title="CANADA - SPORTS",CA: TSN
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213988.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 2" tvg-logo="http://icon.guard447.cyou/logos/ENG_Canada/tsn.jpg" group-title="CANADA - SPORTS",CA: TSN 2
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213989.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 3" tvg-logo="http://icon.guard447.cyou/logos/ENG_Canada/tsn.jpg" group-title="CANADA - SPORTS",CA: TSN 3
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213990.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 4" tvg-logo="http://icon.guard447.cyou/logos/ENG_Canada/tsn.jpg" group-title="CANADA - SPORTS",CA: TSN 4
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213991.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 5" tvg-logo="http://icon.guard447.cyou/logos/ENG_Canada/tsn.jpg" group-title="CANADA - SPORTS",CA: TSN 5
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213992.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 1 | BACKUP" tvg-logo="http://vod-logo.net/photos/2b11ce27135dd6eeec27b497893a5be7.png" group-title="CANADA - SPORTS",CA: TSN 1 | BACKUP
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213993.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 2 | BACKUP" tvg-logo="https://www.vod-logo.net/photos/ca08d332bcd8241ae2ce1f59b67a9a3d.png" group-title="CANADA - SPORTS",CA: TSN 2 | BACKUP
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213994.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 3 | BACKUP" tvg-logo="http://vod-logo.net/photos/8b899744dd4a8a8c8729b8a51322fdfc.png" group-title="CANADA - SPORTS",CA: TSN 3 | BACKUP
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213995.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 4 | BACKUP" tvg-logo="http://vod-logo.net/photos/fcf890f10c448de94f37a61f2aa01dc9.png" group-title="CANADA - SPORTS",CA: TSN 4 | BACKUP
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213996.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 5 | BACKUP" tvg-logo="http://vod-logo.net/photos/bfe79c6cad548c68d9ae1f66a5bbbca9.png" group-title="CANADA - SPORTS",CA: TSN 5 | BACKUP
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213997.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: BEIN SPORTS" tvg-logo="http://43.250.127.44//images/eZ1cwmJFUj3u5Y2qCEROZXO3Eedov-3z5Jnvwcq9f2y8anbav8hczLhjKD6OAhQ7p036V4a_22xtv_tP1s0zPNHjM6vF4G9yCtyL2KCI3OJMGZrfIdspF8uwk1fIJW8SHKyyGhvQpHrct2kguKPAOg.png" group-title="CANADA - SPORTS",CA: BEIN SPORTS
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213998.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: ONE SOCCER" tvg-logo="https://i.postimg.cc/tRPkw8sn/images-q-tbn-ANd9Gc-TUx-Zwai-CUa-VIT7k-O2-NP51sb6Zo-C9AJi-Jv-Ow-s.jpg" group-title="CANADA - SPORTS",CA: ONE SOCCER
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213999.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: FOX SPORTS RACING" tvg-logo="https://i.postimg.cc/kXPCdrf7/images-q-tbn-ANd9Gc-QFf-DHks1-77PHKSP192e-GBU97wnm-LNSH9YXg-s.jpg" group-title="CANADA - SPORTS",CA: FOX SPORTS RACING
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/214000.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SPORTSNET ONE FHD" tvg-logo="http://vod-logo.net/photos/984e85f570456528646884ac2ace8dc1.png" group-title="CANADA - SPORTS",CA: SPORTSNET ONE FHD
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/214002.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SPORTSNET ONTARIO FHD" tvg-logo="http://www.tmsimg.com/assets/s18799_ll_h3_aa.png" group-title="CANADA - SPORTS",CA: SPORTSNET ONTARIO FHD
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/214003.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SPORTSNET 360 FHD" tvg-logo="http://www.tmsimg.com/assets/s49952_ll_h3_aa.png" group-title="CANADA - SPORTS",CA: SPORTSNET 360 FHD
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/214004.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SPORTSNET  WORLD FHD" tvg-logo="http://43.250.127.44//images/M93xvYxi2uZNKkK0Lijik0rUt8A8pfM5PLHOw-La3mL0rmO24H_2CoPhyuOvcQ3gdtGFxtfqJAFGcZTRg0vcBg.png" group-title="CANADA - SPORTS",CA: SPORTSNET  WORLD FHD
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/214005.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SPORTSNET EAST FHD" tvg-logo="http://www.tmsimg.com/assets/s18798_ll_h3_aa.png" group-title="CANADA - SPORTS",CA: SPORTSNET EAST FHD
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/214006.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SPORTSNET WL FHD" tvg-logo="https://logo.iptveditor.com/sportsnet.png" group-title="CANADA - SPORTS",CA: SPORTSNET WL FHD
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/214007.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: FIGHT NETWORK" tvg-logo="http://43.250.127.44//images/M93xvYxi2uZNKkK0Lijik0rUt8A8pfM5PLHOw-La3mJ9voZZj4Y_QAj1HcIykMg7t7GH7cS2Z5WfFgPfP1Rhjg.png" group-title="CANADA - SPORTS",CA: FIGHT NETWORK
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/214008.ts
 
 ##############################################################################    MEXICO  ###########################################################################################################
 
@@ -106,14 +219,59 @@ http://nocable.cc:8080/PHn1bv/649364/46692
 #EXTINF:-1 tvg-id="HBO.es" tvg-name="HBO Latino" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/17/HBO_Logo.svg" group-title="Mexico",HBO Latino
 https://liveorigin01.hbogoasia.com:8443/origin/live/main/HBO/2.m3u8?token=Zalogi
 
+#EXTINF:-1 tvg-id="" tvg-name="CA: APTN" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8ta_vBGtKxD_TxaQPVn9eC5r7e9_YJJrp7Y77Mrv8cCiQ.png" group-title="Canada",CA: APTN
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213939.ts
 
+#EXTINF:-1 tvg-id="" tvg-name="CA: COTTAGE LIFE" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8vYIXWz09_mfleBpC7Pv4zIe7OjEk-MWBll8F36EUcPeQ.png" group-title="Canada",CA: COTTAGE LIFE
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213941.ts
 
+#EXTINF:-1 tvg-id="" tvg-name="CA: DAYSTAR TV" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8tE7Jbw23734sMlELgtX3KbEyltP092vY3b3AuY-D1GsA.png" group-title="Canada",CA: DAYSTAR TV
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213942.ts
 
+#EXTINF:-1 tvg-id="" tvg-name="CA: FAMILY" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8tUy0WB4Rmyl8ULXsLoybdNXZ1wbzRnqruBiLwMo4uxjQ.png" group-title="Canada",CA: FAMILY
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213947.ts
 
+#EXTINF:-1 tvg-id="" tvg-name="CA: LOVE NATURE" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8sjhwZxR_lxEa7rrujV3_x-y7aIc4EInIoENNCq-kVvBA.png" group-title="Canada",CA: LOVE NATURE
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213948.ts
 
+#EXTINF:-1 tvg-id="" tvg-name="CA: MIRACLE" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8sR-F6Iy37E-AKPp8pLv-DWoOSWHqnuytkI3MJZuxOQRA.png" group-title="Canada",CA: MIRACLE
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213950.ts
 
+#EXTINF:-1 tvg-id="" tvg-name="CA: NTV" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8sbrGLsKzbIXzh6fpu8BI4j.png" group-title="Canada",CA: NTV
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213951.ts
 
+#EXTINF:-1 tvg-id="" tvg-name="CA: OLN" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8u7nfGpX2aX6mEUlQ4spkmG.png" group-title="Canada",CA: OLN
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213952.ts
 
+#EXTINF:-1 tvg-id="" tvg-name="CA: ONE" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8vtWknygT92d7wGZfDPzIAzxswzMpjxv7cmuthizCsuLg.png" group-title="Canada",CA: ONE
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213953.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: VISION TV" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8sXaZZ5SP-HAgEpRmeWV4zmx8C_Nn94lNw0SP-9R8eJQQ.png" group-title="Canada",CA: VISION TV
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213956.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: W NETWORK" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8sCqPJXU3-2va-Oq5BBFESrV2uIz3JgPPfRNbLlUVmzWA.png" group-title="Canada",CA: W NETWORK
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213957.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: WGN" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8u3dgJCyWpbl9iMth8x4foj.png" group-title="Canada",CA: WGN
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213958.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: BNN BLOOMBERG" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8sgKV5BlR1ZRi3nAFrsUmve.png" group-title="Canada",CA: BNN BLOOMBERG
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213960.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: CNN HD" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8u_epbRFybqIGKom2AyAf3B.png" group-title="Canada",CA: CNN HD
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213961.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: CP24 HD" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8vBY8ihwJykMlbVJwFV4ht1MgM908i7JM6EEQxm9B4bHg.png" group-title="Canada",CA: CP24 HD
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213962.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: CPAC HD" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8uqupYzr5lOk5X1xV4gE8aGkCUcWkJuy0rcJNGCOAf3mg.png" group-title="Canada",CA: CPAC HD
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213963.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: FOX NEWS" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8ug4MNMcBWpOD-A9g6rHfa86XRFj1P0h_GLMOoP7cjkWg.png" group-title="Canada",CA: FOX NEWS
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213964.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: WEATHER NETWORK" tvg-logo="http://tvc.lat:2082/images/9VjYZwhhuGk4aPOLZl7rszffxdTfxGGODrxhFiCqs8trg7MWMHpvH9ML_09NiwahFO4b8pk3mes2OYovEb-urpElEuUSTc6LG3odU3ARkG8.png" group-title="Canada",CA: WEATHER NETWORK
+http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/213965.ts
 
 
 
