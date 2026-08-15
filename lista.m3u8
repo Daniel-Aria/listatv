@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXiPeGwPbXiVmqNcuvDRL-UEIEcDn7qTEb3g&s" group-title="El Salvador", EL SALVADOR | CANAL 23
 https://tvo.flynetwifi.com/5crjmr1645tqt71ovagufgc1x3d/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Canal4" tvg-name="CANAL 4 OP1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/Canal_4_TCS.png" group-title="EL SALVADOR",CANAL 4 OP1
+#EXTINF:-1 tvg-id="Canal4" tvg-name="CANAL 4 OP1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/Canal_4_TCS.png" group-title="El Salvador",CANAL 4
 http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/17580.ts
 
 #EXTINF:-1 tvg-id="Canal6.sv" tvg-name="CANAL 6" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2016/06/Canal-6-El-Salvador-en-vivo-Online.png" group-title="EL SALVADOR",CANAL 6
@@ -11,7 +11,7 @@ http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/17581.ts
 #EXTINF:-1 tvg-logo="https://www.tvenvivo.com.ar/wp-content/uploads/2023/10/canal-10-el-salvador.png" group-title="El Salvador", EL SALVADOR | Canal 10
 https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="CANAL 12" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3f/Canal12SV2025.svg/revision/latest/scale-to-width-down/1000?cb=20250811170623&path-prefix=es" group-title="EL SALVADOR",CANAL 12
+#EXTINF:-1 tvg-id="" tvg-name="CANAL 12" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3f/Canal12SV2025.svg/revision/latest/scale-to-width-down/1000?cb=20250811170623&path-prefix=es" group-title="El Salvador",CANAL 12
 http://todoparatv.site/live/Ang2511ieus/TS3vyCGsH6/17583.ts
 
 
